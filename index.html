@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Площадь прямоугольника</title>
+<script>
+    // Функция вычисления площади
+    function calcSquare() {
+        let a = document.getElementById("sideA").value;
+        let b = document.getElementById("sideB").value;
+
+        // Преобразуем строки в числа
+        a = parseFloat(a);
+        b = parseFloat(b);
+
+        if (!isNaN(a) && !isNaN(b)) {
+            document.getElementById("square").value = a * b;
+        } else {
+            document.getElementById("square").value = "Ошибка";
+        }
+    }
+</script>
+</head>
+<body>
+
+<h3>Вычисление площади прямоугольника</h3>
+
+<form>
+    Длина (a): <br>
+    <input type="text" id="sideA"><br><br>
+
+    Ширина (b): <br>
+    <input type="text" id="sideB"><br><br>
+
+    Площадь (S = a × b): <br>
+    <input type="text" id="square" onclick="calcSquare()"><br>
+</form>
+
+</body>
+</html>
